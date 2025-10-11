@@ -10,6 +10,6 @@
   },
   "dependencies": {
     "@openauthjs/openauth": "workspace:*",
-    "astro": "5.0.2"
+    "astro": "5.14.3"
   }
 }
